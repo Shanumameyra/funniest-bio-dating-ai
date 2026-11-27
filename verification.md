@@ -19,3 +19,14 @@
   with voice/wants, (4) every word earns its place, punch at end,
   (5) fresh angle, not robot-in-search-of-love or running-on-electricity.
 - Baseline: none published (baseline null).
+
+## Verification (27 Nov 2026, before handoff to finisher)
+- Fresh run: MAKEFUN_OUTPUT_DIR=<fresh dir> python3 main.py → exit 0,
+  output byte-identical to entry.txt (93 bytes, 90 chars, gate 1–180 OK).
+- Read-only simulation: repo copied, chmod a-w, run → exit 0, output
+  identical to entry.txt.
+- Commit: 52897ebfdcb2a71355ca32bd7ce6f3f0931fd548 (pushed, remote HEAD matches).
+- Repo: public, created 2026-11-27T04:13:56Z (after opensAt), homepage =
+  bounty URL, topics makefun + make-fun, LICENSE holds SPDX MIT,
+  .makefun/owner.json holds wallet 8QhbYm7kNGpZ2FsrtVL1unDtK2KE7pcKcfXRfnZKu4jr,
+  README has 3 linked make.fun badges.
